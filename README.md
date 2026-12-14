@@ -42,6 +42,9 @@ Cada cambio se hace en una rama propia, se revisa en un Pull Request con su prev
 
 ## Qué aprendí
 
-Aprendí a desplegar un aplicación en Vercel
-Aprendí cómo crear y manejar mi repositorio con PRs de GitHub
-Aprendí cómo configurar mi proyecto
+- En esta primera parte de la curva de aprendizaje, aprendí cómo puedo empezar a utilizar pnpm como gestor de paquetes que serán utilizadas en mi herramienta.
+
+- Aprendí también cómo puedo desplegar mis aplicaciones en Vercel y cómo trabajr con Pull Requests, realizar cambios en ramas diferentes y fusionar esos cambios
+  con la rama principal.
+
+- Por último, aprendí markdown y cómo documentar bien los commits que hago a cada una de las ramas, entre otros comandos útiles de git.
