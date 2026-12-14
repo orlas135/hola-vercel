@@ -1,18 +1,47 @@
-# Aprendiendo desarrollo WEB con Claude
+# Hola Vercel
 
-Aprendizaje guiado con Claude de desarrollo frontend
-[Mi página WEB](https://hola-vercel-hdp8vwmt3-bit-mind1.vercel.app/)
+Primer proyecto de mi ruta para aprender desarrollo web frontend: una página estática desplegada en Vercel, construida con un flujo de trabajo de equipo (ramas, Pull Requests y previews).
 
-- Git
-- Pnpm
-- Servor
-- Oxlint
-- Oxfmt
-- Vercel
+**Sitio en producción:** [hola-vercel-cyan.vercel.app](https://hola-vercel-cyan.vercel.app)
 
-### Como ejecutar los comandos
+## Herramientas
 
-Usar en la terminal `pnpm install` para instalar las dependiencias necesarias del proyecto
-Usar en la terminal `pnpm run dev` para visualizar los cambios en el navegador en tiempo real
-Usar en la terminal `pnpm run lint` para que el linter organice los archivos JS
-Usar en la terminal `pnpm run fmt` para formatear todos los archivos
+- **Git y GitHub**: control de versiones y repositorio remoto.
+- **pnpm**: gestor de paquetes.
+- **servor**: servidor local con recarga automática.
+- **oxlint**: linter que analiza el código JavaScript y TypeScript en busca de problemas.
+- **oxfmt**: formateador de código.
+- **Vercel**: despliegue y previews de cada Pull Request.
+
+## Cómo ejecutarlo en local
+
+Necesitas tener instalados Node.js y pnpm.
+
+```bash
+git clone git@github.com:orlas135/hola-vercel.git
+cd hola-vercel
+pnpm install
+pnpm run dev
+```
+
+El último comando abre el sitio en el navegador y lo recarga cada vez que guardas un cambio.
+
+## Scripts disponibles
+
+| Comando              | Qué hace                                         |
+| -------------------- | ------------------------------------------------ |
+| `pnpm run dev`       | Levanta el servidor local con recarga automática |
+| `pnpm run lint`      | Analiza el código y reporta problemas            |
+| `pnpm run lint:fix`  | Aplica las correcciones seguras                  |
+| `pnpm run fmt`       | Formatea los archivos del proyecto               |
+| `pnpm run fmt:check` | Verifica el formato sin modificar nada           |
+
+## Flujo de trabajo
+
+Cada cambio se hace en una rama propia, se revisa en un Pull Request con su preview de Vercel y, al hacer merge a `main`, se despliega a producción.
+
+## Qué aprendí
+
+Aprendí a desplegar un aplicación en Vercel
+Aprendí cómo crear y manejar mi repositorio con PRs de GitHub
+Aprendí cómo configurar mi proyecto
